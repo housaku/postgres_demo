@@ -1,0 +1,3 @@
+-- 02_init.sql
+-- CREATE DATABASE app_db;
+-- \connect app_db;
